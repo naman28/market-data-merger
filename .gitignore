@@ -1,0 +1,19 @@
+# Build artifacts
+bin/
+obj/
+*.o
+
+# Generated output
+output.txt
+
+# macOS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
